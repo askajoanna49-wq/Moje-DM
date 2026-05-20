@@ -1,0 +1,15 @@
+{
+  "name": "social-webhook",
+  "version": "1.0.0",
+  "description": "Webhook FB/IG + Claude AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
